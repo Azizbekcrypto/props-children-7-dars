@@ -1,6 +1,3 @@
-// ============================================
-// 1-FAYL: NewBooksSection.jsx
-// ============================================
 import React, { useState } from 'react';
 import { Star, Bookmark, ShoppingCart, ChevronLeft, ChevronRight } from 'lucide-react';
 

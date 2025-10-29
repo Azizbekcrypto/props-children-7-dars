@@ -1,7 +1,4 @@
-
-// ============================================
-// 3-FAYL: App.jsx
-// ============================================
+//
 import React from 'react';
 import NewBooksSection from './components/NewBooksSection';
 import AudioBooksSection from './components/AudioBooksSection';
